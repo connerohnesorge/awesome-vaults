@@ -58,6 +58,7 @@ Rainbell's Personal Vault showing vault of cardboard kanban plugin and more.(don
 [juestchaos Obsidian Plug and Play Vault](https://github.com/juestchaos/Obsidian-Plug-and-Play)
 - A plug and play vault that includes a lot of the popular plugins, and some of the more popular templates. 
 
-[Obsidian Templates](
-
 [bencodezen/bens-obsidian-boilerplate: An opinionated kit to provide people some inspiration and ideas for their own workflows.](https://github.com/bencodezen/bens-obsidian-boilerplate)
+
+[Sciencia Vault](https://github.com/clairechabot/Sciencia_Vault)
+- A vault for managing grad school, research, or academic projects.
