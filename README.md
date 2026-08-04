@@ -45,6 +45,9 @@ This awesome vault is a #showcase of the creators daily bullet journal and task 
 [basisi of ykerus's personal Obsidian vault.](https://github.com/ykerus/obsidian-templates)
 Obsidian vault with task reminders, lesson tracker, milestone tracker, habit tracker, several templates to kickstart meetings, projects, goals, and more! 🚀 
 
+[Second Brain Starter](https://github.com/secondbrainstarter/second-brain-starter)
+- A free, minimal Obsidian starter vault (3 folders, 6 bilingual EN/DE templates, core plugins only) that gets you from zero to a working second brain in 10 minutes. Includes a live demo and a blog with setup guides.
+
 ## travelertechie
 [Obsidian Starter Vault](https://drive.google.com/file/d/1N5IQKertzJFMpHb62SOi2Eq9wR0DV3S6/view?usp=share_link)
 - daily as a bullet journal and task manager. With explanations on how to the creator uses it [here](https://www.travelertechie.com/2022/12/bullet-journal-and-task-management-in.html)
