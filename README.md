@@ -61,3 +61,6 @@ Rainbell's Personal Vault showing vault of cardboard kanban plugin and more.(don
 [Obsidian Templates](
 
 [bencodezen/bens-obsidian-boilerplate: An opinionated kit to provide people some inspiration and ideas for their own workflows.](https://github.com/bencodezen/bens-obsidian-boilerplate)
+
+[XRZ Vault by xrzdev](https://github.com/xrzdevrblx/roblox-obsidian-vault)
+- A vault for Roblox creators with 31,262 linked notes on cutscenes, Blender, Luau, sound, UI and market numbers. Free, download after a Discord login.
